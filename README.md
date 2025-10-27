@@ -9,7 +9,9 @@ Players can choose a class — **Barbarian**, **Mage**, or **Archer** — and ba
 ## 🧱 Features
 - 🪓 **Barbarian:** High defense, strong melee attacks  
 - 🔮 **Mage:** Unpredictable magic with high power  
-- 🏹 **Archer:** Fast attacker with critical hit chance  
+- 🏹 **Archer:** Fast attacker with critical hit chance
+- ⚔️ **Default:**: Low defense, low attack power, very basic class
+- 👹 **Goblin:**: Basic enemy class, similar but harder stats compared to Default
 - ⚔️ Random enemy generation  
 - 🧠 Turn-based battle system  
 
